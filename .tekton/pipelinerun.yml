@@ -6,6 +6,6 @@ spec:
   pipelineRef:
     name: ci-cd-pipeline
   workspaces:
-    - name: shared-workspace
+    - name: output
       persistentVolumeClaim:
-        claimName: oc-pipelines-console-pvc
+        claimName: oc-lab-pvc
