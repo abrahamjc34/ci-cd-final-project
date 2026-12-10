@@ -1,8 +1,8 @@
 # ci-cd-final-project
 
-**Project name:** ci-cd-final-project
-**Course:** CI/CD Tools and Practices (Coursera) — Final Project
-**Description:** A Python Flask counter service with a GitHub Actions CI workflow (flake8 linting and nose unit tests) and an OpenShift Tekton pipeline (cleanup, git-clone, flake8, nose, buildah, deploy).
+- **Project name:** ci-cd-final-project
+- **Course:** CI/CD Tools and Practices (Coursera) — Final Project
+- **Description:** A Python Flask counter service with a GitHub Actions CI workflow (flake8 linting and nose unit tests) and an OpenShift Tekton pipeline (cleanup, git-clone, flake8, nose, buildah, deploy).
 
 This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
 
